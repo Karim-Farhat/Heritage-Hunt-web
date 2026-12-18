@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heritage Hunt press kit</title>
+<meta name="claude:search" content="Press kit for Heritage Hunt, a location-based augmented reality mobile game set in Egypt where players walk to real-world places to find and collect heritage artifacts. The page holds a fact sheet, a gameplay video, six screenshots including augmented reality footage, a feature list and the technology behind the build. It reads as a dark navy and gold one-page game press page, in the style of an indie game presskit or itch.io page.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  /* Layout: one narrow column, the game's own navy-and-gold world, single theme by choice. */
+  :root {
+    --ink:        #080e1b;
+    --panel:      #111c33;
+    --edge:       #24314f;
+    --gold:       #e4b43f;
+    --gold-deep:  #8a6a22;
+    --text:       #dde4f1;
+    --muted:      #8e9db9;
+    --display: "Cinzel", "Georgia", serif;
+    --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--ink);
+    color: var(--text);
+    font-family: var(--body);
+    font-size: 17px;
+    line-height: 1.65;
+  }
+
+  .wrap {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px 96px;
+  }
+
+  h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; }
+
+  a { color: var(--gold); }
+  a:focus-visible, video:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+  /* ---- masthead ---- */
+  header {
+    padding: 72px 0 44px;
+    border-bottom: 1px solid var(--edge);
+  }
+  .eyebrow {
+    font-family: var(--display);
+    font-size: 13px;
+    letter-spacing: 0.34em;
+    text-transform: uppercase;
+    color: var(--gold-deep);
+    margin: 0 0 18px;
+  }
+  h1 {
+    font-size: clamp(42px, 8vw, 74px);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--gold);
+    line-height: 1.05;
+  }
+  .tagline {
+    font-family: var(--display);
+    font-size: clamp(15px, 2.4vw, 19px);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text);
+    margin: 16px 0 0;
+  }
+  .status {
+    display: inline-block;
+    margin-top: 26px;
+    padding: 6px 14px;
+    border: 1px solid var(--gold-deep);
+    border-radius: 2px;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  section { padding-top: 56px; }
+
+  h2 {
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--edge);
+    margin-bottom: 26px;
+  }
+
+  p { max-width: 65ch; }
+  p + p { margin-top: 1.1em; }
+
+  /* ---- fact sheet ---- */
+  dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 2px 32px;
+    margin: 0;
+  }
+  dt {
+    font-family: var(--display);
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding: 9px 0;
+  }
+  dd {
+    margin: 0;
+    padding: 9px 0;
+    font-variant-numeric: tabular-nums;
+  }
+  dt + dd { border-bottom: 1px solid var(--edge); }
+  dl dt { border-bottom: 1px solid var(--edge); }
+
+  /* ---- video ---- */
+  video {
+    width: 100%;
+    max-width: 420px;
+    display: block;
+    border: 1px solid var(--edge);
+    border-radius: 3px;
+    background: #000;
+  }
+  .cap { color: var(--muted); font-size: 14px; margin-top: 12px; }
+
+  /* ---- screenshots ---- */
+  .shots {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 24px;
+    margin: 0;
+  }
+  figure { margin: 0; }
+  figure img {
+    width: 100%;
+    max-width: 100%;
+    display: block;
+    border: 1px solid var(--edge);
+    border-radius: 3px;
+    background: var(--panel);
+  }
+  figcaption {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.45;
+    margin-top: 10px;
+  }
+
+  /* ---- features ---- */
+  ul.feat { list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; }
+  ul.feat li { max-width: 65ch; padding-left: 22px; position: relative; }
+  ul.feat li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 0.62em;
+    width: 7px; height: 7px;
+    background: var(--gold);
+    transform: rotate(45deg);
+  }
+  ul.feat b { font-family: var(--display); font-weight: 500; letter-spacing: 0.04em; color: var(--text); }
+
+  /* ---- contact ---- */
+  .contact {
+    margin-top: 10px;
+    padding: 22px 24px;
+    border: 1px solid var(--edge);
+    border-radius: 3px;
+    background: var(--panel);
+    max-width: 65ch;
+  }
+  .contact p { margin: 0; }
+  .contact p + p { margin-top: 0.8em; }
+  .contact-label {
+    font-family: var(--display);
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .contact a {
+    font-size: 19px;
+    word-break: break-word;
+  }
+
+  footer {
+    margin-top: 72px;
+    padding-top: 22px;
+    border-top: 1px solid var(--edge);
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">Press kit</p>
+    <h1>Heritage Hunt</h1>
+    <p class="tagline">The world is your game.</p>
+    <p><span class="status">Playable prototype &middot; not yet released</span></p>
+  </header>
+
+  <section>
+    <h2>The game</h2>
+    <p>
+      Heritage Hunt turns the street you are standing on into a dig site. Artifacts from
+      Egypt's heritage are scattered across a live map of the real world; walk within reach
+      of one and it opens in augmented reality, where you can turn it over in your hands
+      before it joins your collection.
+    </p>
+    <p>
+      The prototype is built around Alexandria. Ten artifacts, from a seated cat and a
+      gilded sarcophagus to Isis and Osiris, are grouped into three sets that reward players
+      for finishing a theme rather than hoarding whatever is nearest. Artifacts carry rarity
+      tiers, and a level and experience track sits over the map.
+    </p>
+    <p>
+      The longer aim is a platform rather than one country's game: the same loop works
+      anywhere a heritage collection can be digitized, which is why the build keeps its
+      artifact catalogue, spawn rules and economy as data rather than code.
+    </p>
+  </section>
+
+  <section>
+    <h2>Fact sheet</h2>
+    <dl>
+      <dt>Developer</dt><dd>AR Heritage Collector</dd>
+      <dt>Platform</dt><dd>Android, ARCore. iOS planned.</dd>
+      <dt>Status</dt><dd>Playable prototype, unreleased</dd>
+      <dt>Genre</dt><dd>Location-based AR collection game</dd>
+      <dt>Engine</dt><dd>Unity 6 (6000.6.7f1), Universal Render Pipeline</dd>
+      <dt>Setting</dt><dd>Egypt. Prototype built around Alexandria.</dd>
+      <dt>Content</dt><dd>10 artifacts across 3 collectable sets</dd>
+      <dt>Build</dt><dd>78 MB APK, ARM64, IL2CPP</dd>
+      <dt>Players</dt><dd>Single player</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Gameplay</h2>
+    <video controls preload="metadata" poster="03-ar.png">
+      <source src="gameplay.mp4" type="video/mp4">
+      Your browser cannot play this video. The file is gameplay.mp4.
+    </video>
+    <p class="cap">
+      99 seconds, captured on an Android phone: the opening story, the live map, a chest
+      opened in augmented reality where the player is standing, and the collection.
+    </p>
+  </section>
+
+  <section>
+    <h2>Screenshots</h2>
+    <div class="shots">
+      <figure>
+        <img src="01-splash.png" alt="Heritage Hunt loading screen: a gold title over an explorer facing a glowing scarab, with world heritage landmarks behind.">
+        <figcaption>Loading screen</figcaption>
+      </figure>
+      <figure>
+        <img src="02-map.png" alt="A dark navy street map with a blue player marker, a facing cone and a glowing chest nearby, under a level and experience bar.">
+        <figcaption>The live map. The blue marker is you; chests appear within 150 m and open within 40 m.</figcaption>
+      </figure>
+      <figure>
+        <img src="03-ar.png" alt="A wooden chest standing open on a real tiled courtyard floor, seen through the phone camera, with a swipe ring below it.">
+        <figcaption>A chest opens in augmented reality, on the ground where you are standing.</figcaption>
+      </figure>
+      <figure>
+        <img src="04-reveal.png" alt="An Egyptian statue standing on the same real courtyard floor, seen through the phone camera at life size.">
+        <figcaption>The artifact itself, placed in the room at life size.</figcaption>
+      </figure>
+      <figure>
+        <img src="05-collection.png" alt="The collection screen: a grid of artifact tiles, most found and one locked, above a list of set progress.">
+        <figcaption>The collection, with set progress</figcaption>
+      </figure>
+      <figure>
+        <img src="06-artifact.png" alt="An artifact card for the Standing Pharaoh showing its 3D model, rarity, when it was found, its experience value and how many copies the player holds.">
+        <figcaption>An artifact card</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Features</h2>
+    <ul class="feat">
+      <li><b>A real map, not a backdrop.</b> Artifacts are placed against live street geometry, so where you walk decides what you find.</li>
+      <li><b>Augmented reality collection.</b> Each find opens in AR on the ground in front of you, scaled to life and inspectable from any angle.</li>
+      <li><b>Sets over singles.</b> Artifacts belong to themed sets, so the collection rewards finishing a story rather than filling a grid.</li>
+      <li><b>Rarity and progression.</b> Rarity tiers, an experience value per artifact, and a level track carried across sessions.</li>
+      <li><b>Heritage as content.</b> Artifacts, rarity, spawn rules and sets are data, so a new country or museum is a content pack rather than a rebuild.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Built with</h2>
+    <p>
+      Unity 6 on the Universal Render Pipeline, with AR Foundation over ARCore for the
+      augmented reality layer and Mapbox for real-world map data. Every scene, screen and
+      artifact prefab is generated by editor build scripts rather than assembled by hand,
+      which makes a full re-theme of the game a code change. The build is covered by 518
+      automated tests, so spawn maths, progression and interface wiring can be verified
+      without going outside.
+    </p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <div class="contact">
+      <p class="contact-label">Press and partnership enquiries</p>
+      <p><a href="mailto:ehab.elwageeh@ejust.edu.eg">ehab.elwageeh@ejust.edu.eg</a></p>
+      <p>
+        A signed Android build, the full-resolution screenshots and the gameplay capture
+        are available on request.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    Heritage Hunt and the Heritage Hunt logo are the property of AR Heritage Collector.
+    Screenshots and video are from a prototype build and do not represent final quality.
+  </footer>
+
+</div>
+</body>
+</html>

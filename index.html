@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Heritage Hunt press kit</title>
-<meta name="claude:search" content="Press kit for Heritage Hunt, a location-based augmented reality mobile game set in Egypt where players walk to real-world places to find and collect heritage artifacts. The page holds a fact sheet, a gameplay video, six screenshots including augmented reality footage, a feature list and the technology behind the build. It reads as a dark navy and gold one-page game press page, in the style of an indie game presskit or itch.io page.">
+<meta name="claude:search" content="Press kit for Heritage Hunt, a location-based augmented reality mobile game set in Egypt where players walk to real-world places to find and collect heritage artifacts. The page holds a fact sheet, a gameplay video, six screenshots including augmented reality footage, a download link for the Android build, a feature list and the technology behind it. It reads as a dark navy and gold one-page game press page, in the style of an indie game presskit or itch.io page.">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
   /* Layout: one narrow column, the game's own navy-and-gold world, single theme by choice. */
@@ -192,6 +192,41 @@
     word-break: break-word;
   }
 
+  /* ---- download ---- */
+  .download {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px 30px;
+    padding: 24px;
+    border: 1px solid var(--edge);
+    border-radius: 3px;
+    background: var(--panel);
+  }
+  .dl {
+    flex: 0 0 auto;
+    display: inline-block;
+    padding: 13px 26px;
+    border: 1px solid var(--gold);
+    border-radius: 2px;
+    background: rgba(228, 180, 63, 0.10);
+    color: var(--gold);
+    font-family: var(--display);
+    font-size: 15px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+  .dl:hover, .dl:focus-visible { background: rgba(228, 180, 63, 0.22); }
+  .dlnote {
+    flex: 1 1 280px;
+    margin: 0;
+    max-width: 50ch;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+
   footer {
     margin-top: 72px;
     padding-top: 22px;
@@ -214,6 +249,20 @@
     <p class="tagline">The world is your game.</p>
     <p><span class="status">Playable prototype</span></p>
   </header>
+
+  <section>
+    <h2>Play it</h2>
+    <div class="download">
+      <a class="dl" href="https://github.com/Karim-Farhat/Heritage-Hunt-web/releases/download/v0.1.0/HeritageHunt-v0.1.0.apk">Download for Android</a>
+      <p class="dlnote">
+        APK, 78 MB. Needs Android 8.0 or later on a 64-bit, ARCore-capable device, with
+        camera and location permissions, and works best outdoors with a GPS fix. Installing
+        outside Google Play means allowing unknown sources, and Play Protect may warn &mdash;
+        both are normal for a pre-release build.
+        <a href="https://github.com/Karim-Farhat/Heritage-Hunt-web/releases/tag/v0.1.0">Release notes</a>
+      </p>
+    </div>
+  </section>
 
   <section>
     <h2>The game</h2>
